@@ -6,12 +6,7 @@ dependencies:
     - project_browser
 _core:
   default_config_hash: 91i3P8awvIYFdXQQSvFdwY1lAefgDbvay5CulUSmyOo
-label: 'Recommended add-ons'
-id: block.project_browser_block.recommended
-source: block
-source_local_id: 'project_browser_block:recommended'
-provider: project_browser
-active_version: 97ac3c2f798d90b2
+active_version: ed4dec4bb3315378
 versioned_properties:
   active:
     settings:
@@ -27,3 +22,22 @@ versioned_properties:
         filters: null
     fallback_metadata:
       slot_definitions: null
+  97ac3c2f798d90b2:
+    settings:
+      default_settings:
+        id: 'project_browser_block:recommended'
+        label: 'Recommended add-ons'
+        label_display: '0'
+        provider: project_browser
+        paginate: true
+        page_sizes: '12, 24, 36, 48'
+        sort_options: null
+        default_sort: null
+        filters: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Recommended add-ons'
+id: block.project_browser_block.recommended
+provider: project_browser
+source: block
+source_local_id: 'project_browser_block:recommended'

@@ -1,0 +1,22 @@
+uuid: 079643a0-37c9-482a-a023-cebc4ac324a9
+langcode: en
+status: true
+dependencies:
+  module:
+    - canvas
+id: canvas_page.canvas_page.status
+field_name: status
+entity_type: canvas_page
+bundle: canvas_page
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: true
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

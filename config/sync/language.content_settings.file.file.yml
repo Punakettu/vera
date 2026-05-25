@@ -1,0 +1,11 @@
+uuid: 4c630eb9-ca69-4361-b1d2-ae2755d5f9fa
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+id: file.file
+target_entity_type_id: file
+target_bundle: file
+default_langcode: site_default
+language_alterable: false

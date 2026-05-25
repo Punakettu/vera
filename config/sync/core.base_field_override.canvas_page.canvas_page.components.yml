@@ -1,0 +1,18 @@
+uuid: c231158d-6e64-4da9-8b2a-ca6ce862ec83
+langcode: en
+status: true
+dependencies:
+  module:
+    - canvas
+id: canvas_page.canvas_page.components
+field_name: components
+entity_type: canvas_page
+bundle: canvas_page
+label: Components
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: component_tree

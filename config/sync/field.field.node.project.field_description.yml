@@ -14,7 +14,7 @@ bundle: project
 label: Description
 description: 'Describe the page content. This appears as the description in search engine results.'
 required: false
-translatable: false
+translatable: true
 default_value: {  }
 default_value_callback: ''
 settings: {  }

@@ -8,12 +8,7 @@ dependencies:
     - system
 _core:
   default_config_hash: JOKuYLG8G6ETDJv64YXUhUghaA31K9hMYMl6EUmJMIY
-label: Footer
-id: block.system_menu_block.footer
-source: block
-source_local_id: 'system_menu_block:footer'
-provider: system
-active_version: 68bdb40e1ac48125
+active_version: e5ef7f3e493f51fa
 versioned_properties:
   active:
     settings:
@@ -27,3 +22,20 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
+  68bdb40e1ac48125:
+    settings:
+      default_settings:
+        id: 'system_menu_block:footer'
+        label: Footer
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: Footer
+id: block.system_menu_block.footer
+provider: system
+source: block
+source_local_id: 'system_menu_block:footer'

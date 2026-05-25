@@ -1,0 +1,9 @@
+uuid: 519a56d4-a6c5-45f1-ad6b-167d46746680
+langcode: en
+status: true
+dependencies: {  }
+id: fi
+label: Finnish
+direction: ltr
+weight: 1
+locked: false

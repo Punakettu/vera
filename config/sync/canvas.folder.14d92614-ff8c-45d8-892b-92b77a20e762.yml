@@ -5,4 +5,5 @@ dependencies: {  }
 name: 'Purge UI'
 configEntityTypeId: component
 weight: 0
-items: {  }
+items:
+  - block.purge_ui_block

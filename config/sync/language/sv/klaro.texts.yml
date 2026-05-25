@@ -1,0 +1,28 @@
+consentModal:
+  title: 'Användning av personuppgifter och kakor'
+  description: |
+    Välj de tjänster och tredjepartsappar som du tillåter.
+  privacyPolicy:
+    name: integritetspolicy
+    text: |
+      För mer information, läs vår {privacyPolicy}.
+consentNotice:
+  title: 'Användning av personuppgifter och kakor'
+  changeDescription: 'Det har skett förändringar sedan ditt senaste besök. Vänligen uppdatera ditt samtycke.'
+  learnMore: Anpassa
+ok: Accepterar
+save: Spara
+decline: Avslå
+close: Stäng
+acceptAll: 'Acceptera alla'
+acceptSelected: 'Godkänn valda'
+service:
+  disableAll:
+    title: 'Aktivera eller inaktivera alla tjänster'
+  required:
+    title: '(alltid obligatorisk)'
+    description: 'Denna tjänst är alltid obligatorisk.'
+  purposes: Syften
+  purpose: Syfte
+contextualConsent:
+  acceptAlways: Alltid
