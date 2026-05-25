@@ -1,0 +1,11 @@
+uuid: 3be991cd-e0da-4b97-bc7b-e6d1b606f1bb
+langcode: en
+status: true
+dependencies: {  }
+name: Navigation
+configEntityTypeId: component
+weight: 0
+items:
+  - block.navigation_link
+  - block.navigation_shortcuts
+  - block.navigation_user

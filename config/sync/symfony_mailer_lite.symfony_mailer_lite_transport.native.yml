@@ -1,0 +1,10 @@
+uuid: b8bb4eaf-3d79-4e3d-87f4-1ecf86a6a85e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: fmIZX47PjCIVObQh6Ao8FQfKjkWy-FzUE-OvsbDmMjQ
+id: native
+label: 'PHP native sendmail'
+plugin: native
+configuration: {  }

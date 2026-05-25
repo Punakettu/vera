@@ -1,0 +1,9 @@
+uuid: 8c62e78c-e556-4540-a819-28eae52d2c1b
+langcode: en
+status: true
+dependencies: {  }
+name: Drupical
+configEntityTypeId: component
+weight: 0
+items:
+  - block.events_block

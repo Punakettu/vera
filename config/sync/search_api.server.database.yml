@@ -1,0 +1,17 @@
+uuid: cbe43c5b-7e95-445c-bb2c-bb928f55b4f3
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api_db
+_core:
+  default_config_hash: hRqEQBUqpEyEdMNV3xPtwBociKNsyRBQnNE-IELHsmI
+id: database
+name: Database
+description: 'Uses database tables for indexing content.'
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 3
+  matching: partial
+  phrase: bigram

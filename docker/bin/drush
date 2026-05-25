@@ -1,0 +1,18 @@
+#!/bin/sh
+
+# Start at the current directory
+dir=$PWD
+
+# While not at the root (/)
+while [ "$dir" != "/" ]; do
+  # If vendor/bin/drush exists, run it
+  if [ -x "$dir/vendor/bin/drush" ]; then
+    "$dir/vendor/bin/drush" "$@"
+    exit $?
+  fi
+  # Go up one directory level
+  dir=$(dirname "$dir")
+done
+
+echo "Could not find drush in any parent directory."
+exit 1

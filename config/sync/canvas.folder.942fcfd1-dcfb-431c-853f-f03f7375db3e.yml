@@ -1,0 +1,11 @@
+uuid: 942fcfd1-dcfb-431c-853f-f03f7375db3e
+langcode: en
+status: true
+dependencies: {  }
+name: Hero
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.haven_theme.cta
+  - sdc.haven_theme.hero-billboard
+  - sdc.haven_theme.hero-side-by-side

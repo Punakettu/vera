@@ -1,0 +1,10 @@
+uuid: 3089fda8-979d-4bdc-9c5b-8fda6dd4b08e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: GufBG4ciNyD-y2OVzA-OaTPou_uOUTrrPmaDe3GFeoQ
+id: secondary
+label: 'Secondary navigation'
+description: 'Site section links for content outside the main navigation'
+locked: false

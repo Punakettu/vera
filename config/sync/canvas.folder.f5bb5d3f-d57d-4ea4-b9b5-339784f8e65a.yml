@@ -1,0 +1,14 @@
+uuid: f5bb5d3f-d57d-4ea4-b9b5-339784f8e65a
+langcode: en
+status: true
+dependencies: {  }
+name: Card
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.haven_theme.card
+  - sdc.haven_theme.card-feature
+  - sdc.haven_theme.card-icon
+  - sdc.haven_theme.card-logo
+  - sdc.haven_theme.card-pricing
+  - sdc.haven_theme.card-testimonial

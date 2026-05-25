@@ -1,0 +1,16 @@
+uuid: ad50e6f8-0cc4-42ae-bd2e-d70907c41977
+langcode: en
+status: true
+dependencies: {  }
+name: 'Lists (Views)'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.views_block.blog-all
+  - block.views_block.blog-latest
+  - block.views_block.blog-related
+  - block.views_block.projects-all
+  - block.views_block.projects-featured
+  - block.views_block.projects-latest
+  - block.views_block.projects-related
+  - block.views_block.recent_pages-block_recent_pages

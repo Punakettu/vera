@@ -1,0 +1,110 @@
+services:
+  app:
+    container_name: "${COMPOSE_PROJECT_NAME}-app"
+    hostname: "${COMPOSE_PROJECT_NAME}"
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: dev
+      args:
+        USER_UID: "${USER_UID:-82}"
+        USER_GID: "${USER_GID:-82}"
+    volumes:
+      - .:/app:delegated
+    environment:
+      APP_ENV: "${APP_ENV:-local}"
+      DRUPAL_ROUTES: "https://${DRUPAL_HOSTNAME},https://drupal-${DRUPAL_HOSTNAME}"
+      # To enable xdebug, run `export XDEBUG_ENABLE=true` before (re)starting your project.
+      # Optionally, you can add this to your default environments variables to enable or disable
+      # xdebug by default (like /etc/environments, ~/.bashrc, or ~/.zshrc).
+      XDEBUG_ENABLE: "${XDEBUG_ENABLE:-false}"
+      XDEBUG_CONFIG: "${XDEBUG_CONFIG:-}"
+      PHP_IDE_CONFIG: "${PHP_IDE_CONFIG:-serverName=${DRUPAL_HOSTNAME}}"
+      # DOCKERHOST: host.docker.internal
+      # Use drush server to run functional tests, so we don't have to care about
+      # permission or SSL issues.
+      DRUPAL_VARNISH_HOST: "${COMPOSE_PROJECT_NAME}-varnish"
+      DRUPAL_VARNISH_PORT: 6081
+      REDIS_HOST: redis
+      PROJECT_NAME: "${PROJECT_NAME}"
+      DRUSH_OPTIONS_URI: "https://${DRUPAL_HOSTNAME}"
+    depends_on:
+      db:
+        condition: service_healthy
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+      - "${DRUPAL_HOSTNAME}:host-gateway"
+    networks:
+      - internal
+      - stonehenge-network
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}-app.entrypoints=https"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}-app.rule=Host(`drupal-${DRUPAL_HOSTNAME}`)"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}-app.tls=true"
+      - "traefik.http.services.${COMPOSE_PROJECT_NAME}-app.loadbalancer.server.port=8080"
+      - "traefik.docker.network=stonehenge-network"
+  redis:
+    container_name: "${COMPOSE_PROJECT_NAME}-redis"
+    image: redis:8-alpine
+    command: [sh, -c, "rm -f /data/dump.rdb && redis-server --save ''"]
+    networks:
+      - internal
+  db:
+    container_name: "${COMPOSE_PROJECT_NAME}-db"
+    image: mysql:8
+    command:
+      - --max_allowed_packet=512M
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_swedish_ci
+      - --skip-log-bin
+    environment:
+      MYSQL_DATABASE: drupal
+      MYSQL_USER: drupal
+      MYSQL_PASSWORD: drupal
+      MYSQL_INITDB_SKIP_TZINFO: 1
+      MYSQL_RANDOM_ROOT_PASSWORD: 1
+    healthcheck:
+      test: mysqladmin ping -h 127.0.0.1 -u $$MYSQL_USER --password=$$MYSQL_PASSWORD
+      interval: 1s
+      timeout: 1s
+      retries: 30
+    volumes:
+      - db_volume:/var/lib/mysql
+    ports:
+      - 3306
+    networks:
+      - internal
+  varnish:
+    container_name: "${COMPOSE_PROJECT_NAME}-varnish"
+    image: wodby/varnish:6.0
+    environment:
+      VARNISH_BACKEND_HOST: "${COMPOSE_PROJECT_NAME}-app"
+      VARNISH_BACKEND_PORT: 8080
+      VARNISH_CACHE_STATIC_FILES: "1"
+      VARNISH_ALLOW_UNRESTRICTED_PURGE: "1"
+      VARNISH_CONFIG_PRESET: "drupal"
+    depends_on:
+      - app
+    networks:
+      - internal
+      - stonehenge-network
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}-varnish.entrypoints=https"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}-varnish.rule=Host(`${DRUPAL_HOSTNAME}`)"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}-varnish.tls=true"
+      - "traefik.http.services.${COMPOSE_PROJECT_NAME}-varnish.loadbalancer.server.port=6081"
+      - "traefik.docker.network=stonehenge-network"
+
+networks:
+  internal:
+    external: false
+  stonehenge-network:
+    external: true
+
+volumes:
+  db_volume:
+  ssh:
+    name: stonehenge-ssh
+    external: true

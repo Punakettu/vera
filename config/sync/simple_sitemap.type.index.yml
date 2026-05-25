@@ -1,0 +1,12 @@
+uuid: 1e75eb85-a6e7-4552-b26e-05fb87f8ea4c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: K43IaqewW148P3bm7MdUobehznGuzFGzxBBILe8b9aQ
+id: index
+label: 'Sitemap Index'
+description: 'The sitemap index sitemap type. A sitemap of this type lists sitemaps of all other types.'
+sitemap_generator: index
+url_generators:
+  - index

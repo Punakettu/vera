@@ -1,0 +1,21 @@
+uuid: 7f9c4f7f-2726-4317-9f68-0d73cc8799a7
+langcode: en
+status: true
+dependencies:
+  module:
+    - canvas
+    - node
+_core:
+  default_config_hash: oaeFL7Ymh4Wr4YmTf9ZYWWTtDJcFyvy0hMTh2s5HKQk
+id: node.field_component_tree
+field_name: field_component_tree
+entity_type: node
+type: component_tree
+settings: {  }
+module: canvas
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

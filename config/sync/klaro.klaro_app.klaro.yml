@@ -1,0 +1,29 @@
+uuid: 08512bf4-d242-40a0-8d1b-4076025c04ba
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: yJMjnCd1crAJ0JIK6OCjPMR02i5aWX23Oaicydck620
+id: klaro
+label: 'Consent manager'
+description: 'Klaro! Cookie & Consent manager saves your consent status in the browser.'
+default: true
+required: true
+opt_out: false
+only_once: false
+contextual_consent_only: null
+contextual_consent_text: null
+info_url: 'https://github.com/klaro-org/klaro-js/blob/master/README.md'
+privacy_policy_url: ''
+purposes:
+  - cms
+cookies:
+  -
+    regex: klaro
+    path: ''
+    domain: ''
+callback_code: ''
+javascripts: {  }
+wrapper_identifier: {  }
+attachments: {  }
+weight: 0

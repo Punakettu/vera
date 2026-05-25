@@ -1,0 +1,9 @@
+uuid: 5528c109-fc4a-4f5d-bf81-972636e07d06
+langcode: en
+status: true
+dependencies: {  }
+name: Other
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.navigation.title
