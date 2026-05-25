@@ -868,6 +868,17 @@ $settings['entity_update_batch_size'] = 50;
  */
 $settings['entity_update_backup'] = TRUE;
 
+/**
+ * SMTP mail settings.
+ *
+ * Defaults route to mailpit, which Stonehenge exposes locally.
+ */
+$config['symfony_mailer_lite.symfony_mailer_lite_transport.smtp']['configuration']['host'] = getenv('SMTP_HOST') ?: 'stonehenge';
+$config['symfony_mailer_lite.symfony_mailer_lite_transport.smtp']['configuration']['port'] = (int) (getenv('SMTP_PORT') ?: 1025);
+$config['symfony_mailer_lite.symfony_mailer_lite_transport.smtp']['configuration']['user'] = getenv('SMTP_USER') ?: '';
+$config['symfony_mailer_lite.symfony_mailer_lite_transport.smtp']['configuration']['pass'] = getenv('SMTP_PASSWORD') ?: '';
+$config['symfony_mailer_lite.symfony_mailer_lite_transport.smtp']['configuration']['query']['verify_peer'] = filter_var(getenv('SMTP_VERIFY_PEER') ?: 'false', FILTER_VALIDATE_BOOLEAN);
+
 $env = getenv('APP_ENV');
 
 if ($env) {

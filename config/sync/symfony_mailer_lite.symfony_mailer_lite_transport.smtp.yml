@@ -1,0 +1,20 @@
+uuid: 8317d22a-e2c3-40a9-b1f5-0ba2e1c01bba
+langcode: en
+status: true
+dependencies: {  }
+id: smtp
+label: SMTP
+plugin: smtp
+configuration:
+  user: ''
+  pass: ''
+  pass_key: ''
+  use_key_module: false
+  host: stonehenge
+  port: 1025
+  query:
+    verify_peer: true
+    local_domain: ''
+    restart_threshold: 100
+    restart_threshold_sleep: 0
+    ping_threshold: 100
