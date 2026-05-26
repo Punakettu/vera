@@ -1,0 +1,18 @@
+uuid: cc25a8f6-9469-4b8b-92f5-395d1a8fc8d6
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.project
+id: node.project.changed
+field_name: changed
+entity_type: node
+bundle: project
+label: Changed
+description: 'The time that the node was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

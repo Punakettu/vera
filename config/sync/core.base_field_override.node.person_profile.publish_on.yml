@@ -1,0 +1,18 @@
+uuid: d370a5b1-901c-44e3-83c5-9799be1f237f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person_profile
+id: node.person_profile.publish_on
+field_name: publish_on
+entity_type: node
+bundle: person_profile
+label: 'Publish on'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: timestamp

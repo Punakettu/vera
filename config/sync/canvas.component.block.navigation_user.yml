@@ -6,9 +6,18 @@ dependencies:
     - navigation
 _core:
   default_config_hash: GfqNBNgjohvxbgIjRbJPtkFhhy1lO31t5xXo6tk9y1A
-active_version: f84481a87841fd79
+active_version: b1e17ec4885768e0
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: navigation_user
+        label: User
+        label_display: '0'
+        provider: navigation
+    fallback_metadata:
+      slot_definitions: null
+  f84481a87841fd79:
     settings:
       default_settings:
         id: navigation_user

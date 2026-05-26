@@ -8,9 +8,21 @@ dependencies:
     - system
 _core:
   default_config_hash: JOKuYLG8G6ETDJv64YXUhUghaA31K9hMYMl6EUmJMIY
-active_version: e5ef7f3e493f51fa
+active_version: 68bdb40e1ac48125
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:footer'
+        label: Footer
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  e5ef7f3e493f51fa:
     settings:
       default_settings:
         id: 'system_menu_block:footer'

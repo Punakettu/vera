@@ -6,9 +6,18 @@ dependencies:
     - drupical
 _core:
   default_config_hash: BVcklj6e4OtLjI35EHHAnvPag_26cImMaltq1fDssiE
-active_version: 56e6814537cb4a7b
+active_version: 190c703c16aaf9ac
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: events_block
+        label: 'Events Feed'
+        label_display: '0'
+        provider: drupical
+    fallback_metadata:
+      slot_definitions: null
+  56e6814537cb4a7b:
     settings:
       default_settings:
         id: events_block

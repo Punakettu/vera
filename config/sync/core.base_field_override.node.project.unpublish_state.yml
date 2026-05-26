@@ -1,0 +1,20 @@
+uuid: a60303c7-2aca-4e56-bee4-53c482e02a9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.project
+  module:
+    - options
+id: node.project.unpublish_state
+field_name: unpublish_state
+entity_type: node
+bundle: project
+label: 'Unpublish state'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

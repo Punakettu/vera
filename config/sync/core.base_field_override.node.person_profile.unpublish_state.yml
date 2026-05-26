@@ -1,0 +1,20 @@
+uuid: a20d7c10-a9cb-47c6-b406-f5dbf49e804a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person_profile
+  module:
+    - options
+id: node.person_profile.unpublish_state
+field_name: unpublish_state
+entity_type: node
+bundle: person_profile
+label: 'Unpublish state'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

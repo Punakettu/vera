@@ -6,9 +6,18 @@ dependencies:
     - dashboard
 _core:
   default_config_hash: n6kmStcLZuApfssTHYgbRPdykkRDhSnDwPpIKSGgYA0
-active_version: 04f0698e45d876f4
+active_version: 0b51e33f5f49694c
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: dashboard_site_status
+        label: 'Site Status'
+        label_display: '0'
+        provider: dashboard
+    fallback_metadata:
+      slot_definitions: null
+  04f0698e45d876f4:
     settings:
       default_settings:
         id: dashboard_site_status

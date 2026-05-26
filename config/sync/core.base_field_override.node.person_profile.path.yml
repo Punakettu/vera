@@ -1,0 +1,20 @@
+uuid: a3790fb5-61ec-4f60-91bb-2815d42f507d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person_profile
+  module:
+    - path
+id: node.person_profile.path
+field_name: path
+entity_type: node
+bundle: person_profile
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

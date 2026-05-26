@@ -1,0 +1,20 @@
+uuid: ce399033-e946-4b8f-9545-99ff9a701a0c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.page
+  module:
+    - options
+id: node.page.unpublish_state
+field_name: unpublish_state
+entity_type: node
+bundle: page
+label: 'Unpublish state'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

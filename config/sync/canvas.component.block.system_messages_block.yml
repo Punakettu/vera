@@ -6,9 +6,18 @@ dependencies:
     - system
 _core:
   default_config_hash: 5fYlyOJ4-iQfCddf5IRORWEJcXMwp7-SjxLDIemRZCo
-active_version: a8c238d8945ee74a
+active_version: 0fd5234097704a5d
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: system_messages_block
+        label: Messages
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+  a8c238d8945ee74a:
     settings:
       default_settings:
         id: system_messages_block

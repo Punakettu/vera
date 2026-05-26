@@ -8,9 +8,20 @@ dependencies:
     - views
 _core:
   default_config_hash: a_9waBsvMHdgagHk_PYugZHQx6io8tL4Zbj6F21kDNk
-active_version: 2bafa73056b62bd0
+active_version: 7591c7009b5b270b
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: 'views_block:recent_content-block_recent_content'
+        label: 'Recent content'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+  2bafa73056b62bd0:
     settings:
       default_settings:
         id: 'views_block:recent_content-block_recent_content'

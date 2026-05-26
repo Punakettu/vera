@@ -8,9 +8,21 @@ dependencies:
     - system
 _core:
   default_config_hash: bBnrHQYOTzBR2OTZe5l8X7hcxpy11DlBJIB35FPkb3c
-active_version: 790459812222bae2
+active_version: c51abfe3d72a2c9a
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:top-tasks'
+        label: 'Top tasks'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  790459812222bae2:
     settings:
       default_settings:
         id: 'system_menu_block:top-tasks'

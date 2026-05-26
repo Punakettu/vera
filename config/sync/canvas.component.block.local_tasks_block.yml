@@ -4,9 +4,20 @@ status: false
 dependencies: {  }
 _core:
   default_config_hash: 7wryr3a94ik38uTQpBiCyVk4WMUcMiMbMMdXs-CIlpA
-active_version: 3272d90a25a0706f
+active_version: 429966cebad152ba
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: local_tasks_block
+        label: Tabs
+        label_display: '0'
+        provider: core
+        primary: true
+        secondary: true
+    fallback_metadata:
+      slot_definitions: null
+  3272d90a25a0706f:
     settings:
       default_settings:
         id: local_tasks_block

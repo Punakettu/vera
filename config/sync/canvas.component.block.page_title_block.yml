@@ -4,9 +4,18 @@ status: false
 dependencies: {  }
 _core:
   default_config_hash: sgtHZkp2NIYqj5aqIRW8YSHwaRY7RQTbcettLQWbcV0
-active_version: e6ca3d14a999d680
+active_version: 90ce139b2d3e2601
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: page_title_block
+        label: 'Page title'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+  e6ca3d14a999d680:
     settings:
       default_settings:
         id: page_title_block

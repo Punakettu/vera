@@ -4,9 +4,18 @@ status: false
 dependencies: {  }
 _core:
   default_config_hash: qoqwGrJ_BIjMweu4aQyjOnui1_OUFSTTwravxunNw9Y
-active_version: fdf1f84b235993f6
+active_version: c02b777b3b56af3d
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: dashboard_placeholder
+        label: Placeholder
+        label_display: '0'
+        provider: dashboard
+    fallback_metadata:
+      slot_definitions: null
+  fdf1f84b235993f6:
     settings:
       default_settings:
         id: dashboard_placeholder

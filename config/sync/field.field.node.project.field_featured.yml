@@ -14,7 +14,7 @@ bundle: project
 label: Featured
 description: 'Select this to display this project as the featured item on project pages. If multiple items are selected, the most recently created item will appear.'
 required: false
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:

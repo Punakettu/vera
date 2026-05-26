@@ -1,0 +1,22 @@
+uuid: 62539709-85b3-4381-b07c-2e9e72b5a016
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person_profile
+id: node.person_profile.promote
+field_name: promote
+entity_type: node
+bundle: person_profile
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: false
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

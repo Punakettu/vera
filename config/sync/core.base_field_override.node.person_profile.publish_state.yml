@@ -1,0 +1,20 @@
+uuid: d721a09d-4ef0-44d5-91f8-2208b058c89e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person_profile
+  module:
+    - options
+id: node.person_profile.publish_state
+field_name: publish_state
+entity_type: node
+bundle: person_profile
+label: 'Publish state'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

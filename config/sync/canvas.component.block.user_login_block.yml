@@ -6,9 +6,18 @@ dependencies:
     - user
 _core:
   default_config_hash: j7XHSoskpB1lJnw6B9jS8838UEFWpmA6SYhZnYe2mjM
-active_version: 08dd0ee1c03bc1fd
+active_version: c6887f2904ac0974
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: user_login_block
+        label: 'User login'
+        label_display: '0'
+        provider: user
+    fallback_metadata:
+      slot_definitions: null
+  08dd0ee1c03bc1fd:
     settings:
       default_settings:
         id: user_login_block

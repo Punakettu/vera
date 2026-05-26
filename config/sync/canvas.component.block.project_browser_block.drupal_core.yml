@@ -6,9 +6,23 @@ dependencies:
     - project_browser
 _core:
   default_config_hash: FLR0S3ZXJT7LWCtEciFq9DbHZBOHh0timIilyM-BTdg
-active_version: a10c464a42c1c928
+active_version: 50103420ba2af480
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: 'project_browser_block:drupal_core'
+        label: 'Core modules'
+        label_display: '0'
+        provider: project_browser
+        paginate: true
+        page_sizes: '12, 24, 36, 48'
+        sort_options: null
+        default_sort: null
+        filters: null
+    fallback_metadata:
+      slot_definitions: null
+  a10c464a42c1c928:
     settings:
       default_settings:
         id: 'project_browser_block:drupal_core'

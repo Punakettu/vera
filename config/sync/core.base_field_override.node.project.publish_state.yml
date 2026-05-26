@@ -1,0 +1,20 @@
+uuid: 2b2d1063-677e-4a48-8109-cc66a7408f58
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.project
+  module:
+    - options
+id: node.project.publish_state
+field_name: publish_state
+entity_type: node
+bundle: project
+label: 'Publish state'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

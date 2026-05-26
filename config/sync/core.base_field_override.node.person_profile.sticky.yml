@@ -1,0 +1,22 @@
+uuid: 29bf9359-d23b-4147-aebb-9e209a8f25db
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person_profile
+id: node.person_profile.sticky
+field_name: sticky
+entity_type: node
+bundle: person_profile
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: false
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean
