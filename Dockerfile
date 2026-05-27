@@ -193,3 +193,33 @@ USER www-data
 
 ENTRYPOINT ["/usr/local/bin/docker-entrypoint"]
 CMD ["supervisord", "-c", "/etc/supervisord.conf"]
+
+# ---------------------------------------------------------------------------
+# build — installs composer dependencies and runs the drupal scaffold, then
+# hands a fully populated /app to the prod stage. Unlike local dev (which
+# bind-mounts the source), the image must contain code + vendor, so we copy
+# the build context and let composer regenerate the gitignored bits
+# (vendor/, web/core, contrib, recipes, scaffolded web/*.php).
+# ---------------------------------------------------------------------------
+FROM base AS build
+
+USER root
+
+COPY . /app
+
+# --no-dev keeps phpunit/phpstan/phpcs out of the runtime image; drush now
+# lives under "require" so it survives. Scripts run so core-composer-scaffold
+# generates index.php et al — do NOT add --no-scripts.
+RUN composer install --no-dev --no-interaction --optimize-autoloader --prefer-dist \
+    && chown -R www-data:www-data /app
+
+# ---------------------------------------------------------------------------
+# prod — runtime image with code baked in. FROM base (not dev) so it inherits
+# the stock 82:82 www-data ids, the supervisord CMD and WORKDIR /app, with no
+# Xdebug or dev tooling.
+# ---------------------------------------------------------------------------
+FROM base AS prod
+
+COPY --from=build --chown=www-data:www-data /app /app
+
+USER www-data
