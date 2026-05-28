@@ -1,0 +1,5 @@
+services:
+  Drupal\vera\EventSubscriber\CacheHeadersSubscriber:
+    autowire: true
+    tags:
+      - { name: event_subscriber }

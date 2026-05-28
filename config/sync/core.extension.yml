@@ -112,6 +112,7 @@ module:
   varnish_image_purge: 0
   varnish_purge_tags: 0
   varnish_purger: 0
+  vera: 0
   view_password: 0
   views_infinite_scroll: 0
   views_ui: 0

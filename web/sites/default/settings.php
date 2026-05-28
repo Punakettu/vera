@@ -745,7 +745,11 @@ if (file_exists('modules/contrib/redis/redis.services.yml') && extension_loaded(
  * Varnish settings.
  */
 if ($varnish_host = getenv('DRUPAL_VARNISH_HOST')) {
-  // Cache everything for 1 year by default.
+  // Cache everything for 1 year by default. This is the shared-cache TTL
+  // (Varnish, CDN); Varnish is purged via the purge / varnish_purger
+  // modules when content changes. The vera module's CacheHeadersSubscriber
+  // splits this into a short browser max-age + must-revalidate while
+  // keeping this value as s-maxage so clients see fresh content quickly.
   $config['system.performance']['cache']['page']['max_age'] = 31536000;
   $varnish_backend = parse_url(getenv('DRUSH_OPTIONS_URI'), PHP_URL_HOST);
 

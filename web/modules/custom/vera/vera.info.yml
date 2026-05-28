@@ -1,0 +1,5 @@
+name: Vera
+type: module
+description: 'Custom code for the Vera project.'
+package: Custom
+core_version_requirement: ^10.3 || ^11
