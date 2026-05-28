@@ -747,7 +747,7 @@ if (file_exists('modules/contrib/redis/redis.services.yml') && extension_loaded(
 if ($varnish_host = getenv('DRUPAL_VARNISH_HOST')) {
   // Cache everything for 1 year by default.
   $config['system.performance']['cache']['page']['max_age'] = 31536000;
-  $varnish_backend = parse_url($drush_options_uri, PHP_URL_HOST);
+  $varnish_backend = parse_url(getenv('DRUSH_OPTIONS_URI'), PHP_URL_HOST);
 
   // settings.php doesn't know about existing configuration yet so we can't
   // just append new headers to an already existing headers array here.
