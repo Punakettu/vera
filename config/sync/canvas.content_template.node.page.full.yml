@@ -8,6 +8,7 @@ dependencies:
     - canvas.component.sdc.haven_theme.heading
     - canvas.component.sdc.haven_theme.section
     - canvas.component.sdc.haven_theme.text
+    - core.base_field_override.node.page.title
     - core.entity_view_mode.node.full
     - field.field.node.page.field_content
     - filter.format.content_format
@@ -34,11 +35,11 @@ component_tree:
     component_id: sdc.haven_theme.section
     component_version: c6eea4f08b0e0778
     inputs:
-      columns: '1 column'
       width: 70%
+      columns: '1 column'
+      mobile_columns: 1
       margin_block_start: '48'
       margin_block_end: '48'
-      mobile_columns: 1
       padding_block_start: '0'
       padding_block_end: '0'
       section_header: true

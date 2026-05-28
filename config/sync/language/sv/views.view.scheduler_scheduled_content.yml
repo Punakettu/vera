@@ -58,6 +58,7 @@ display:
       tab_options:
         title: Innehåll
   user_page:
+    display_title: Användare
     display_options:
       menu:
         title: Schemalagd
@@ -67,4 +68,3 @@ display:
         uid:
           exception:
             title: Alla
-    display_title: Användare

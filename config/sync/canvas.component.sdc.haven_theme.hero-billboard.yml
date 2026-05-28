@@ -17,11 +17,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: zgcbNMP1FGFwUN9N1lURYqO8YeqAqw6Sq4tj4jd0yos
-label: 'Hero billboard'
-id: sdc.haven_theme.hero-billboard
-source: sdc
-source_local_id: 'haven_theme:hero-billboard'
-provider: haven_theme
 active_version: 1d223068bd6931f9
 versioned_properties:
   active:
@@ -109,3 +104,8 @@ versioned_properties:
       slot_definitions:
         hero_slot:
           title: 'Hero content'
+label: 'Hero billboard'
+id: sdc.haven_theme.hero-billboard
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:hero-billboard'

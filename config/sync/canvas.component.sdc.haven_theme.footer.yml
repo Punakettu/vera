@@ -6,11 +6,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: hcfJ7y1ueCGPKmHFHK41S-q182Isb0nWZrdFVOW2Nz4
-label: Footer
-id: sdc.haven_theme.footer
-source: sdc
-source_local_id: 'haven_theme:footer'
-provider: haven_theme
 active_version: d696cea1796b650e
 versioned_properties:
   active:
@@ -36,3 +31,8 @@ versioned_properties:
           title: 'Utility links'
         footer_utility_last:
           title: 'Copyright text'
+label: Footer
+id: sdc.haven_theme.footer
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:footer'

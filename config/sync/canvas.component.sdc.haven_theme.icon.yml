@@ -8,11 +8,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: k1dAPmOpjZoi6oc7bOEupc9JiUQXwqo5UXTMcKa38zc
-label: Icon
-id: sdc.haven_theme.icon
-source: sdc
-source_local_id: 'haven_theme:icon'
-provider: haven_theme
 active_version: 7d2cdaeca3752d68
 versioned_properties:
   active:
@@ -41,3 +36,8 @@ versioned_properties:
           expression: ℹ︎list_string␟value
     fallback_metadata:
       slot_definitions: {  }
+label: Icon
+id: sdc.haven_theme.icon
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:icon'

@@ -7,11 +7,6 @@ dependencies:
     - options
 _core:
   default_config_hash: kUcUJb1FSBWDoj4y3vcQ9aTiEyaVM6uxtDmgUg3XKuk
-label: Title
-id: sdc.navigation.title
-source: sdc
-source_local_id: 'navigation:title'
-provider: navigation
 active_version: f7072e7d10fc2cb1
 versioned_properties:
   active:
@@ -58,3 +53,8 @@ versioned_properties:
         content:
           title: Content
           description: 'Content of title.'
+label: Title
+id: sdc.navigation.title
+provider: navigation
+source: sdc
+source_local_id: 'navigation:title'

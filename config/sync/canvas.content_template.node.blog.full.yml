@@ -12,6 +12,7 @@ dependencies:
     - canvas.component.sdc.haven_theme.hero-billboard
     - canvas.component.sdc.haven_theme.section
     - canvas.component.sdc.haven_theme.text
+    - core.base_field_override.node.blog.title
     - core.entity_view_mode.node.full
     - field.field.media.image.field_media_image
     - field.field.node.blog.field_blog__byline
@@ -59,10 +60,10 @@ component_tree:
       margin_block_end: '48'
       padding_block_start: '32'
       padding_block_end: '64'
-      section_header: true
-      section_footer: false
       restrict_width: true
       background_color: white
+      section_header: true
+      section_footer: false
   '1:header_slot:0:866289d1-c67e-458b-8268-2c649449ddff':
     parent_uuid: 0de59968-2760-41a3-bff9-2fb5c7939828
     slot: header_slot
@@ -151,6 +152,7 @@ component_tree:
     inputs:
       width: 100%
       columns: '1 column'
+      views_columns: '3 columns'
       mobile_columns: '1'
       margin_block_start: '48'
       margin_block_end: '48'
@@ -158,7 +160,6 @@ component_tree:
       padding_block_end: '0'
       section_header: true
       section_footer: true
-      views_columns: '3 columns'
   '2:header_slot:0:a01c674b-64b4-41ce-af6b-c7d6a220da60':
     parent_uuid: cf982ad7-f594-4fcd-9609-2bf883e522ec
     slot: header_slot
@@ -194,10 +195,10 @@ component_tree:
       margin_block_end: '32'
       padding_block_start: '32'
       padding_block_end: '32'
-      section_header: false
-      section_footer: false
       restrict_width: true
       background_color: accent
+      section_header: false
+      section_footer: false
   '3:main_slot:0:6b95b84e-1e06-4a5e-980b-e7fc9f61e086':
     parent_uuid: 241bbe4f-0d9a-4efb-9ab1-4c422caf7282
     slot: main_slot
@@ -256,8 +257,8 @@ component_tree:
       size: medium
       icon: arrow-right
       icon_first: false
-      disabled: false
       mobile_width: false
+      disabled: false
   '3:main_slot:1:group_slot:1:f15c4c8c-86da-4419-a774-3fec6d078efd':
     parent_uuid: 696668fa-1930-43a8-9088-82b0d5ce7526
     slot: group_slot
@@ -270,6 +271,6 @@ component_tree:
       label: 'Learn more'
       size: medium
       icon_first: false
-      disabled: false
       mobile_width: false
+      disabled: false
 exposed_slots: {  }

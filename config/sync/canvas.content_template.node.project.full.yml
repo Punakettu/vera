@@ -13,6 +13,7 @@ dependencies:
     - canvas.component.sdc.haven_theme.hero-billboard
     - canvas.component.sdc.haven_theme.section
     - canvas.component.sdc.haven_theme.text
+    - core.base_field_override.node.project.title
     - core.entity_view_mode.node.full
     - field.field.media.image.field_media_image
     - field.field.node.project.field_content
@@ -86,10 +87,10 @@ component_tree:
       margin_block_end: '0'
       padding_block_start: '32'
       padding_block_end: '64'
-      section_header: true
-      section_footer: false
       restrict_width: true
       background_color: white
+      section_header: true
+      section_footer: false
   '1:header_slot:0:df7fd2fd-fd48-4985-852a-cabec3ff6b34':
     parent_uuid: 11e06ea9-332b-4d86-b261-9fed63e27620
     slot: header_slot
@@ -128,15 +129,15 @@ component_tree:
     inputs:
       width: 100%
       columns: '1 column'
+      views_columns: '3 columns'
       mobile_columns: '1'
       margin_block_start: '48'
       margin_block_end: '48'
       padding_block_start: '0'
       padding_block_end: '0'
+      restrict_width: false
       section_header: true
       section_footer: true
-      views_columns: '3 columns'
-      restrict_width: false
   '2:header_slot:0:a7f95691-931b-4fc5-b247-cf9f43eed040':
     parent_uuid: 60d97ba7-c1d3-4533-9491-40076dfe544f
     slot: header_slot
@@ -172,10 +173,10 @@ component_tree:
       margin_block_end: '32'
       padding_block_start: '32'
       padding_block_end: '32'
-      section_header: false
-      section_footer: false
       restrict_width: true
       background_color: accent
+      section_header: false
+      section_footer: false
   '3:main_slot:0:85efe9c2-efd7-49b9-bef5-b16c634337f5':
     parent_uuid: 6ebea812-1513-413f-98a6-a31d22d07ee6
     slot: main_slot
@@ -234,8 +235,8 @@ component_tree:
       size: medium
       icon: arrow-right
       icon_first: false
-      disabled: false
       mobile_width: false
+      disabled: false
   '3:main_slot:1:group_slot:1:d375cd4b-2beb-4df7-bf3e-33608b6c0a60':
     parent_uuid: 5050826a-4a01-494b-ad71-9fe50354154d
     slot: group_slot
@@ -248,8 +249,8 @@ component_tree:
       label: 'Learn more'
       size: medium
       icon_first: false
-      disabled: false
       mobile_width: false
+      disabled: false
   '4:313d93e6-3848-45c4-8297-1159412ceba0':
     uuid: 313d93e6-3848-45c4-8297-1159412ceba0
     component_id: sdc.haven_theme.section

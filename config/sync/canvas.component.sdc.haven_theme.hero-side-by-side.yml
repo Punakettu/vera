@@ -17,11 +17,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: W0wXQzsyGNafiRmaYCGsoH-9D74PhCPCNYOF_VI_0RU
-label: 'Hero side-by-side'
-id: sdc.haven_theme.hero-side-by-side
-source: sdc
-source_local_id: 'haven_theme:hero-side-by-side'
-provider: haven_theme
 active_version: 7b3e4a0b87c54bc7
 versioned_properties:
   active:
@@ -97,3 +92,8 @@ versioned_properties:
       slot_definitions:
         hero_slot:
           title: Content
+label: 'Hero side-by-side'
+id: sdc.haven_theme.hero-side-by-side
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:hero-side-by-side'

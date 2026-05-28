@@ -8,11 +8,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: Navr5bSSs6dzVuuwD6G8YGY4IPoB6Uap89SstKteetE
-label: Blockquote
-id: sdc.haven_theme.blockquote
-source: sdc
-source_local_id: 'haven_theme:blockquote'
-provider: haven_theme
 active_version: cc5b33810a04e564
 versioned_properties:
   active:
@@ -103,3 +98,8 @@ versioned_properties:
           expression: ℹ︎string␟value
     fallback_metadata:
       slot_definitions: {  }
+label: Blockquote
+id: sdc.haven_theme.blockquote
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:blockquote'

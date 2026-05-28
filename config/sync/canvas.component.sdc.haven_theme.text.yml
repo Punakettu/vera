@@ -11,11 +11,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: SRZnT5KHd4xD0JSmQawxDIIpIZSBWl-WsQ_En-loDFQ
-label: Text
-id: sdc.haven_theme.text
-source: sdc
-source_local_id: 'haven_theme:text'
-provider: haven_theme
 active_version: 75c8d6e04ca4b729
 versioned_properties:
   active:
@@ -160,3 +155,8 @@ versioned_properties:
           expression: ℹ︎list_string␟value
     fallback_metadata:
       slot_definitions: {  }
+label: Text
+id: sdc.haven_theme.text
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:text'

@@ -58,6 +58,7 @@ display:
       tab_options:
         title: Sisältö
   user_page:
+    display_title: Käyttäjä
     display_options:
       menu:
         title: Ajastettu
@@ -67,4 +68,3 @@ display:
         uid:
           exception:
             title: Kaikki
-    display_title: Käyttäjä

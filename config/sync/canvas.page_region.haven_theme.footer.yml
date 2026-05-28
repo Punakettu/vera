@@ -21,8 +21,8 @@ dependencies:
 _core:
   default_config_hash: 3SFd057XFjQiemEs63N6vIADRY-rLjO2ji-rbejR00c
 id: haven_theme.footer
-theme: haven_theme
 region: footer
+theme: haven_theme
 component_tree:
   '0:03f9a527-f09e-4b82-bf98-2cbf1b3d5a47':
     uuid: 03f9a527-f09e-4b82-bf98-2cbf1b3d5a47
@@ -74,10 +74,10 @@ component_tree:
     component_version: 7a3163ee5e2a1c66
     inputs:
       flex_direction: column
+      flex_gap: md
       items_align: start
       flex_align: center
       radius: sm
-      flex_gap: md
   '0:footer_last:0:group_slot:0:de72ac79-7c7a-487a-ac38-35ca5148e383':
     parent_uuid: 5cc54bbe-edf7-4145-a559-c00be60db83d
     slot: group_slot

@@ -10,6 +10,7 @@ dependencies:
     - canvas.component.sdc.haven_theme.image
     - canvas.component.sdc.haven_theme.section
     - canvas.component.sdc.haven_theme.text
+    - core.base_field_override.node.person_profile.title
     - core.entity_view_mode.node.full
     - field.field.media.image.field_media_image
     - field.field.node.person_profile.field_badge
@@ -130,9 +131,9 @@ component_tree:
       padding_block_end: '32'
       reverse_mobile: true
       restrict_width: true
+      background_color: white
       section_header: false
       section_footer: false
-      background_color: white
   '1:main_slot:0:28084d29-8410-402e-9550-ebd89db06492':
     parent_uuid: 6bb047dc-0553-4724-962f-bf9bb4bc1dc3
     slot: main_slot
@@ -192,8 +193,8 @@ component_tree:
       flex_align: center
       radius: sm
       padding: md
-      stretch: false
       background: muted
+      stretch: false
   '1:main_slot:1:main_slot:1:group_slot:0:e7900bf5-c9a3-425f-abc9-256424f95c0b':
     parent_uuid: 7f568bd9-9a67-493f-b02f-ab88068fb696
     slot: group_slot

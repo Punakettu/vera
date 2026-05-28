@@ -1,9 +1,0 @@
-uuid: 14d92614-ff8c-45d8-892b-92b77a20e762
-langcode: en
-status: true
-dependencies: {  }
-name: 'Purge UI'
-configEntityTypeId: component
-weight: 0
-items:
-  - block.purge_ui_block

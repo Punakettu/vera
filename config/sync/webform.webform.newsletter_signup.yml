@@ -4,9 +4,9 @@ status: open
 dependencies: {  }
 _core:
   default_config_hash: Ks49mLEbK8w_oDG_Se32Pxy-p7J8G0o7ZqF7bZHcWy8
+weight: 0
 open: null
 close: null
-weight: 0
 uid: 1
 template: false
 archive: false

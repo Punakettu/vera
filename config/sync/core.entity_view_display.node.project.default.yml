@@ -94,5 +94,4 @@ hidden:
   field_seo_description: true
   field_seo_image: true
   field_seo_title: true
-  langcode: true
   search_api_excerpt: true

@@ -12,11 +12,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: jQdHs9ONwCYimU-bsfo8DjGbYbGJOidUgrhsFv_zyso
-label: 'Pricing card'
-id: sdc.haven_theme.card-pricing
-source: sdc
-source_local_id: 'haven_theme:card-pricing'
-provider: haven_theme
 active_version: 8b1a744c877e8029
 versioned_properties:
   active:
@@ -235,3 +230,8 @@ versioned_properties:
           expression: ℹ︎boolean␟value
     fallback_metadata:
       slot_definitions: {  }
+label: 'Pricing card'
+id: sdc.haven_theme.card-pricing
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:card-pricing'

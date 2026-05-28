@@ -8,11 +8,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: YXRxHyQo4k3dpnSGPhVRFVMlpbFeIKOnkDIG7e1RJYk
-label: Grid
-id: sdc.haven_theme.grid
-source: sdc
-source_local_id: 'haven_theme:grid'
-provider: haven_theme
 active_version: 0a5595fef10a7122
 versioned_properties:
   active:
@@ -145,3 +140,8 @@ versioned_properties:
       slot_definitions:
         main_slot:
           title: Grid
+label: Grid
+id: sdc.haven_theme.grid
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:grid'

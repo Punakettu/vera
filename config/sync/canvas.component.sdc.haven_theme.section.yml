@@ -17,11 +17,6 @@ dependencies:
     - haven_theme
 _core:
   default_config_hash: KQX8QXnarncbDC932gsmIYCxCu-2pGGD6IhyhVzQ4DQ
-label: Section
-id: sdc.haven_theme.section
-source: sdc
-source_local_id: 'haven_theme:section'
-provider: haven_theme
 active_version: 5b4b8ecb2a253440
 versioned_properties:
   active:
@@ -914,3 +909,8 @@ versioned_properties:
           title: Grid
         footer_slot:
           title: Footer
+label: Section
+id: sdc.haven_theme.section
+provider: haven_theme
+source: sdc
+source_local_id: 'haven_theme:section'
